@@ -1,0 +1,174 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#f6f9ff;
+color:#333;
+}
+
+nav{
+background:linear-gradient(90deg,#8dd9ff,#c7b5ff);
+padding:15px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+.hero{
+text-align:center;
+padding:80px 20px;
+background:linear-gradient(135deg,#dff7ff,#efe5ff);
+}
+
+.hero h1{
+font-size:3rem;
+color:#7263ff;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.2rem;
+margin-bottom:20px;
+}
+
+.boton{
+background:#7263ff;
+color:white;
+padding:12px 25px;
+border-radius:30px;
+text-decoration:none;
+}
+
+.intro{
+max-width:900px;
+margin:auto;
+padding:50px 20px;
+text-align:center;
+}
+
+.intro h2{
+color:#7263ff;
+margin-bottom:20px;
+}
+
+.tarjetas{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+padding:40px;
+}
+
+.tarjeta{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.tarjeta:hover{
+transform:translateY(-8px);
+}
+
+.tarjeta h3{
+color:#7263ff;
+margin-bottom:10px;
+}
+
+footer{
+background:#8c7dff;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+.sentimientos{
+padding:60px 20px;
+text-align:center;
+}
+
+.sentimientos h2{
+color:#7263ff;
+margin-bottom:30px;
+}
+
+.botones-sentimientos{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.boton-sentimiento{
+background:white;
+padding:15px 25px;
+border-radius:15px;
+text-decoration:none;
+color:#333;
+font-weight:bold;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.boton-sentimiento:hover{
+transform:scale(1.05);
+}
+
+.datos{
+padding:60px 20px;
+background:linear-gradient(135deg,#dff7ff,#efe5ff);
+text-align:center;
+}
+
+.datos h2{
+color:#7263ff;
+margin-bottom:30px;
+}
+
+.datos-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+max-width:1000px;
+margin:auto;
+}
+
+.dato{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dato h3{
+font-size:2rem;
+color:#7263ff;
+margin-bottom:10px;
+}
+
+.tarjeta-link{
+text-decoration:none;
+color:inherit;
+}
+
+.tarjeta{
+transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta:hover{
+transform:translateY(-8px);
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+cursor:pointer;
+}

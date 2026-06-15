@@ -1,0 +1,196 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test de Estrés</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="saludmental.html">Salud Mental</a>
+        <a href="estres.html">Estrés</a>
+        <a href="ansiedad.html">Ansiedad</a>
+        <a href="mindfulness.html">Mindfulness</a>
+        <a href="test-estres.html">Test Estrés</a>
+        <a href="test-ansiedad.html">Test Ansiedad</a>
+    </nav>
+
+    <header class="hero">
+        <h1>Test de Estrés Académico</h1>
+
+        <p>
+            Responde según cómo te has sentido durante las últimas dos semanas.
+        </p>
+    </header>
+
+    <section class="intro">
+
+        <h2>Cuestionario</h2>
+
+        <form id="testEstres">
+
+            <div class="tarjeta">
+
+                <h3>1. Me he sentido abrumado por mis responsabilidades académicas.</h3>
+
+                <select class="respuesta">
+                    <option value="0">Nunca</option>
+                    <option value="1">Rara vez</option>
+                    <option value="2">A veces</option>
+                    <option value="3">Frecuentemente</option>
+                    <option value="4">Casi siempre</option>
+                </select>
+
+            </div>
+
+            <br>
+
+            <div class="tarjeta">
+
+                <h3>2. Me cuesta concentrarme durante mis estudios.</h3>
+
+                <select class="respuesta">
+                    <option value="0">Nunca</option>
+                    <option value="1">Rara vez</option>
+                    <option value="2">A veces</option>
+                    <option value="3">Frecuentemente</option>
+                    <option value="4">Casi siempre</option>
+                </select>
+
+            </div>
+
+            <br>
+
+            <div class="tarjeta">
+
+                <h3>3. Me siento agotado por las tareas o exámenes.</h3>
+
+                <select class="respuesta">
+                    <option value="0">Nunca</option>
+                    <option value="1">Rara vez</option>
+                    <option value="2">A veces</option>
+                    <option value="3">Frecuentemente</option>
+                    <option value="4">Casi siempre</option>
+                </select>
+
+            </div>
+
+            <br>
+
+            <div class="tarjeta">
+
+                <h3>4. Tengo dificultades para dormir debido a preocupaciones académicas.</h3>
+
+                <select class="respuesta">
+                    <option value="0">Nunca</option>
+                    <option value="1">Rara vez</option>
+                    <option value="2">A veces</option>
+                    <option value="3">Frecuentemente</option>
+                    <option value="4">Casi siempre</option>
+                </select>
+
+            </div>
+
+            <br>
+
+            <div class="tarjeta">
+
+                <h3>5. Me siento nervioso antes de evaluaciones importantes.</h3>
+
+                <select class="respuesta">
+                    <option value="0">Nunca</option>
+                    <option value="1">Rara vez</option>
+                    <option value="2">A veces</option>
+                    <option value="3">Frecuentemente</option>
+                    <option value="4">Casi siempre</option>
+                </select>
+
+            </div>
+
+            <br><br>
+
+            <button type="button" class="boton" onclick="calcularEstres()">
+                Ver resultado
+            </button>
+
+        </form>
+
+        <br><br>
+
+        <div id="resultado" class="tarjeta" style="display:none; margin-top:30px;">
+        </div>
+
+    </section>
+
+    <footer>
+        Proyecto Comunal sobre Salud Mental Estudiantil
+    </footer>
+
+    <script>
+
+        function calcularEstres() {
+
+            let total = 0;
+
+            const respuestas = document.querySelectorAll(".respuesta");
+
+            respuestas.forEach(respuesta => {
+                total += parseInt(respuesta.value);
+            });
+
+            let mensaje = "";
+
+            if (total <= 5) {
+
+                mensaje =
+                    "<h2>🟢 Estrés Bajo</h2>" +
+                    "<p><strong>Puntaje obtenido:</strong> " + total + " de 20 puntos.</p>" +
+                    "<p>Parece que actualmente manejas adecuadamente las demandas académicas.</p>";
+
+            }
+
+            else if (total <= 12) {
+
+                mensaje =
+                    "<h2>🟡 Estrés Moderado</h2>" +
+                    "<p><strong>Puntaje obtenido:</strong> " + total + " de 20 puntos.</p>" +
+                    "<p>Podrías beneficiarte de estrategias de organización, descanso y autocuidado.</p>";
+
+            }
+
+            else {
+
+                mensaje =
+                    "<h2>🔴 Estrés Elevado</h2>" +
+                    "<p><strong>Puntaje obtenido:</strong> " + total + " de 20 puntos.</p>" +
+                    "<p>Podrías estar experimentando un nivel importante de estrés académico. Considera buscar apoyo si estas dificultades persisten.</p>";
+
+            }
+
+            mensaje +=
+                "<br><p><strong>Escala de interpretación:</strong> 0-5 = Estrés Bajo | 6-12 = Estrés Moderado | 13-20 = Estrés Elevado</p>";
+
+            mensaje +=
+                "<br><p><strong>Importante:</strong> Este test es únicamente orientativo y no constituye un diagnóstico profesional. Si tienes preocupaciones sobre tu bienestar emocional, consulta a un profesional de la salud mental.</p>";
+
+            const resultado = document.getElementById("resultado");
+
+            resultado.style.display = "block";
+            resultado.innerHTML = mensaje;
+
+        }
+
+    </script>
+
+</body>
+
+</html>
+```
